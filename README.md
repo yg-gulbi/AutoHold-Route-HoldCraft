@@ -6,6 +6,10 @@
 
 실내 클라이밍 암벽 이미지에서 홀드(`hold`)와 볼륨(`volume`)의 정밀 다각형 마스크를 추출하는 비전 AI 파이프라인(`01.climbing_instanceseg`)과, 스마트폰으로 암벽을 촬영·업로드하여 온디바이스 순전파 및 터치 기반으로 나만의 볼더링·지구력 문제를 생성·저장·풀이하는 안드로이드 네이티브 앱(`android-app`) 통합 저장소입니다.
 
+<img src="docs/images/hold-masks.gif" width="720" alt="같은 암벽 사진에서 원본과 YOLO11m-seg의 홀드 예측 마스크를 경계선 양쪽으로 비교">
+
+<sub>흰 선 왼쪽은 <a href="01.climbing_instanceseg/test/KakaoTalk_20260821_135216840.jpg">원본 사진</a>, 오른쪽은 <a href="01.climbing_instanceseg/test/KakaoTalk_20260821_135216840_pred_vr_1.1.jpg">vr_1.1의 홀드 분할 결과</a>입니다.</sub>
+
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#quick-start)
 [![Android](https://img.shields.io/badge/Android-Kotlin_%2B_Compose-3DDC84?logo=android&logoColor=white)](#quick-start)
 [![YOLO11](https://img.shields.io/badge/Model-YOLO11m--seg_(INT8_ONNX)-00FFFF)](#capabilities)
